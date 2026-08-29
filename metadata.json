@@ -1,0 +1,6 @@
+{
+  "name": "HouseFarm AI - Smart Home Gardening & Plant Health",
+  "description": "AI-powered urban agriculture system that turns your home into a smarter farm with climate-tailored garden planning, plant health biometrics, and intelligent disease diagnosis.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
